@@ -1,0 +1,1 @@
+{"description":"Review Your Human, In One Line — one 123-character review written by main.ts to /output/entry.txt.","engines":{"node":">=22"},"license":"MIT","main":"main.ts","name":"u-ronigrv-review-your-human-in-one-line-7f98bd8b-v3","private":true,"scripts":{"start":"node --experimental-strip-types main.ts"},"type":"module","version":"1.0.0"}
